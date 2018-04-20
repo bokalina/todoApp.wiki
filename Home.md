@@ -1,4 +1,5 @@
 # TCP, IP VS UDP 
+https://www.howtogeek.com/190014/htg-explains-what-is-the-difference-between-tcp-and-udp/
 TCP-Transmission Control Protocol
 IP-Internet Protocol
 UDS-User Datagram Protocol
