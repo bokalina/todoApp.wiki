@@ -24,3 +24,12 @@ So the difference is an abstract class can have implemented methods whereas a in
 The reason they are separate is so a class can implement several interfaces. Java and C# restrict a class to inherent from a single parent class. Some languages allow you to inherit from multiple classes and you could accomplish the work of an interface via a "purely" abstract class. But multiple inheritance has its problems, namely the dreaded Diamond Problem
 
 
+## Summary
+Interfaces fulfill two goals:
+
+1. They allow the programmer to be more abstract when referencing objects (for example, var vehicle : Vehicle, can reference any car, truck, etc... anything that is a vehicle (and not care what type it is.) This occurs at "program time".
+When the vehicle.start_engine() function is invoked, the correct function associated with the real object is actually used. This occurs at "run time".
+
+2. They require the programmer to create specific functions that are expected in an implementing class when it implements an Interface.
+Again, this allows all objects in a "set" of like objects to be treated based on the "high level" type of the set, rather than on the specific type of the individual object.
+
