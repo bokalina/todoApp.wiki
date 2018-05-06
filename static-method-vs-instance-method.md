@@ -31,5 +31,6 @@ for non-static method you must instantiate the class.
 
 5. Static methods can’t access instance methods and instance variables directly. Instance method can access static variables and static methods directly.
 
+6. Static methods can't be overriden as it is part of a class rather than an object. Instance methods can be overridden only if they are inherited by the subclass. A method declared final cannot be overridden. 
 
 
