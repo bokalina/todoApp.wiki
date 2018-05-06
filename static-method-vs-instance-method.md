@@ -19,3 +19,17 @@ for non-static method you must instantiate the class.
 
 - Static methods are usually useful for operations that don't require any data from an instance of the class (from 'this') and can perform their intended purpose solely using their arguments.
 
+## Difference between Static methods and Instance methods
+
+1. Instance method are methods which require an object of its class to be created before it can be called. Static methods are the methods in Java that can be called without creating an object of class.
+
+2. Static method is declared with static keyword. Instance method is not with static keyword.
+
+3. Static method means which will exist as a single copy for a class. But instance methods exist as multiple copies depending on the number of instances created for that class.
+
+4. Static methods can be invoked by using class reference. Instance or non static methods are invoked by using object reference.
+
+5. Static methods can’t access instance methods and instance variables directly. Instance method can access static variables and static methods directly.
+
+
+
