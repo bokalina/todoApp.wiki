@@ -6,3 +6,7 @@ syntactic garbage- unreachable (there is no path to it)
 
 https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)
 https://en.wikipedia.org/wiki/Garbage_(computer_science)
+
+
+
+a program that automatically removes unwanted data held temporarily in memory during processing.
