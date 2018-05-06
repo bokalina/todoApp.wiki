@@ -2,7 +2,7 @@
 
 - **Overriding** means having two methods with the same method name and parameters (i.e., method signature). One of the methods is in the parent class and the other is in the child class. Overriding allows a child class to provide a specific implementation of a method that is already provided its parent class.
 
-method **overloading** is the process of defining more than one function in a class with the same name but different argument lists. at the line of function calling, the complier will invoke the correct one by using the type and member of the argument.
+_method **overloading** is the process of defining more than one function in a class with the same name but different argument lists. at the line of function calling, the complier will invoke the correct one by using the type and member of the argument._
 
 - **JavaScript does not support overloading**.
 
