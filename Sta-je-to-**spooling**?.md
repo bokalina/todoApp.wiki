@@ -1,0 +1,5 @@
+Spooling- sending (data that is intended for printing or processing on a peripheral device) to an intermediate store.
+SPOOL is an acronym for simultaneous peripheral operations on-line.
+Spooling works like a typical request queue where data, instructions and processes from multiple sources are accumulated for execution later on. Generally, it is maintained on computer’s physical memory, buffers or the I/O device-specific interrupts. The spool is processed in FIFO manner i.e. whatever first instruction is there in the queue will be popped and executed.
+
+The most common can be found in I/O devices like keyboard printers and mouse. For example, In printer, the documents/files that are sent to the printer are first stored in the memory or the printer spooler. Once the printer is ready, it fetches the data from the spool and prints it.
